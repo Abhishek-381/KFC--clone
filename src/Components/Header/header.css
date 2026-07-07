@@ -1,0 +1,33 @@
+.headerWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+.link{
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.link:hover{ 
+  color: gray;
+}
+.menu-link ul {
+  text-decoration: none;
+  display: flex;
+  list-style-type: none;
+}
+.menu-link ul li {
+  margin: 0 8px;
+}
+.menu-link ul li a {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: black;
+}

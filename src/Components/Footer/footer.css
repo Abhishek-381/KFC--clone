@@ -1,0 +1,38 @@
+.footer-wrapper{
+    margin-top: 98px;
+    border-top: 1px solid #ddd;
+
+}
+
+.footer-wrapper img{
+    display: block;
+    margin: 0 auto;
+    margin-top: 48px;
+    margin-bottom: 48px;
+}
+
+.footer-inner ul{
+    margin: 0;
+    padding: 0;
+
+}
+
+.footer-inner ul li{
+ list-style-type: none;
+}
+
+.footer-inner ul li a{
+text-decoration:navy;
+color: #222;
+font-weight:500px;
+
+}
+
+.footer-inner ul li a img{
+    width: 200px;
+}
+
+.copywrite{
+    padding: 16px 0;
+    text-align: center;
+}
